@@ -218,3 +218,5 @@ Please post in the issue tracker with any questions or issues.
 * [RAGHack livestream: Building RAG with PostgreSQL](https://www.youtube.com/watch?v=Dk65oQjYAfo)
 * [RAG chat with Azure AI Search + Python](https://github.com/Azure-Samples/azure-search-openai-demo/)
 * [Develop Python apps that use Azure AI services](https://learn.microsoft.com/azure/developer/python/azure-ai-for-python-developers)
+
+<!-- Automated workflow verification: OpenCode Go deepseek-v4.1-flash -->
